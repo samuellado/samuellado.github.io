@@ -17,12 +17,8 @@ This paper analyses the effects of a transition from a means-tested to a univers
 **The causal effects of mandatory gender equality plans** (with Sara Ayllón and Bernat Remolins)
 
 **Do minimum wages change non-wage working conditions? Evidence from collective agreements** (with Ferran Elias, Rubén Pérez-Sanz, and Marc Riudavets-Barcons)
-<details>
-<summary>Abstract</summary>
-We study whether minimum-wage increases affect non-wage working conditions specified in collective agreements. Using administrative data on 1,114 Spanish province–sector bargaining units, we measure working hours, holidays, work–life balance, overtime, employment flexibility, training, social benefits, and safety. Exploiting differential exposure to Spain's 2017–2019 increases, we find little evidence of deterioration and rule out economically meaningful changes in hours, holidays, and employment flexibility. Descriptive evidence shows that most expiring agreements are replaced, yet new agreements generally retain existing terms. When no replacement is signed, automatic renewal and ultra-activity provide mechanisms for sustaining negotiated conditions.
-</details>
 
-**Teleworking and childcare across Europe: Is there a childcare digital divide?** (with Sara Ayllón, Pablo Brugarolas, and Enza Simeone)
+**Child penalties and gender inequalities in the labour market: A cohort study among Spanish workers** (with Amaia Ayala-García, Laura Serra-Saurina, and José Ignacio Silva)
 
 ## Working papers
 
@@ -51,7 +47,7 @@ Ayllón, S.; Lado, S. (2025). **The causal impact of school-meal programmes on c
 This paper is the first to meta-analyse the literature on the causal effects of school-meal programmes on children's behavioural, health and educational outcomes in developed countries, while addressing potential publication bias and heterogeneity between studies. We create a sample of 2,821 estimates from 42 studies and gather 59 aspects reflecting the context in which each estimate was obtained, including type of data, programme characteristics, student population, estimation method and publication quality, among others. We employ both linear and non-linear techniques to correct for publication bias, and we use Bayesian model averaging to study heterogeneous effects and address model uncertainty. The results are consistent with small publication bias — with the exception of studies devoted to analysing test scores, which appear more selective when reporting results. Once publication bias is accounted for, we find that school-meal programmes in high-income economies have minimal impact on students' behaviour, health and education. Our heterogeneity analysis documents the fact that means-tested programmes and breakfast initiatives yield the greatest benefits for children's outcomes.
 </details>
 
-Ayllón, S.; Brugarolas, P.; Lado, S. (2023). **The level of inequality of opportunity in Spain: An estimation using Artificial Intelligence**, Instituto de Estudios Fiscales. <a class="pub-link" href="https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2023_06.pdf" target="_blank" rel="noopener">PDF</a>
+Ayllón, S.; Brugarolas, P.; Lado, S. (2023). **The level of inequality of opportunity in Spain: An estimation using Artificial Intelligence**, Instituto de Estudios Fiscales [permanent working paper]. <a class="pub-link" href="https://www.ief.es/docs/destacados/publicaciones/papeles_trabajo/2023_06.pdf" target="_blank" rel="noopener">PDF</a>
 <span class="pub-note">Media coverage: <a href="https://www.elconfidencial.com/economia/2023-07-16/estudio-hacienda-constata-deterioro-meritocracia_3701234/" target="_blank" rel="noopener">El Confidencial</a>, <a href="https://www.elconfidencial.com/economia/2023-08-22/desigualdad-igualda-oportunidades-ascensor-social_3721577/" target="_blank" rel="noopener">El Confidencial</a>.</span>
 
 ## Journal publications
